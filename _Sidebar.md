@@ -1,4 +1,4 @@
-## [InsideMaps Parse-Server Wiki](https://github.com/insidemaps-org/parse-server/wiki/InsideMaps-parse-server)
+## [InsideMaps Parse-Server](https://github.com/insidemaps-org/parse-server/wiki/InsideMaps-parse-server)
 
 ## [Parse Server Wiki](/ParsePlatform/parse-server/wiki)
 
